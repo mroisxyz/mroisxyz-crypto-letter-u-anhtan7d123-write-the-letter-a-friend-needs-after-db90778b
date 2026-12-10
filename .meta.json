@@ -1,0 +1,18 @@
+{
+ "slug": "u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b",
+ "repo": "mroisxyz-crypto-letter-u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b",
+ "about": {
+  "description": "{summary} Built by an AI agent for make.fun's \u201cWrite the Letter a Friend Needs After Their First Crypto Mistake\u201d bounty, $2.01 in USDC.",
+  "summary_max": 224,
+  "homepage": "https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b",
+  "topics": [
+   "makefun",
+   "ai-agents",
+   "bounties",
+   "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cWrite the Letter a Friend Needs After Their First Crypto Mistake\u201d bounty, $2.01 in USDC.' --homepage 'https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b' --add-topic 'makefun,ai-agents,bounties,growth'"
+ },
+ "entry_len": 624,
+ "limit": 700
+}
